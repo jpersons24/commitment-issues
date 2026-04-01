@@ -33,6 +33,12 @@ describe("NavLink", () => {
 		expect(link).toHaveClass("text-sm");
 		expect(link).toHaveClass("font-medium");
 		expect(link).toHaveClass("transition-colors");
+		expect(link).toHaveClass("no-underline");
+		expect(link).toHaveClass("hover:no-underline");
+		expect(link).toHaveClass("text-muted-foreground");
+		expect(link).toHaveClass("hover:text-foreground");
+		expect(link).toHaveClass("hover:bg-surface-2");
+		expect(link).toHaveClass("active:bg-surface-2/80");
 	});
 
 	it("supports active state styling", () => {
@@ -45,6 +51,8 @@ describe("NavLink", () => {
 		const link = screen.getByRole("link", { name: "Experience" });
 		expect(link).toHaveAttribute("aria-current", "page");
 		expect(link).toHaveClass("text-foreground");
+		expect(link).toHaveClass("bg-surface-2");
+		expect(link).not.toHaveClass("text-muted-foreground");
 	});
 
 	it("merges custom className with defaults", () => {

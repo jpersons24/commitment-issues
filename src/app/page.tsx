@@ -2,11 +2,8 @@ import { Container, PageHeader } from "@/components/ui";
 
 export default function Home() {
 	return (
-		<Container as={"main"}>
-			<PageHeader
-				title="Home"
-				description="Welcome to my Commitment Issues!"
-			/>
+		<Container className={"py-4"}>
+			<PageHeader title="Home Page" />
 		</Container>
 	);
 }
