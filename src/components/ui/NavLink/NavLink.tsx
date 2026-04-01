@@ -8,10 +8,15 @@ export interface NavLinkProps {
 	className?: string;
 }
 
-export const NavLink = ({ href, children, isActive, className }: NavLinkProps) => {
+export const NavLink = ({
+	href,
+	children,
+	isActive,
+	className,
+}: NavLinkProps) => {
 	return (
 		<Link
-			className={`text-sm font-medium transition-colors ${isActive ? "text-foreground" : ""} ${className}`}
+			className={`text-sm font-medium transition-colors no-underline hover:no-underline hover:text-foreground hover:bg-surface-2 active:bg-surface-2/80 ${isActive ? "text-foreground bg-surface-2" : "text-muted-foreground"} ${className}`}
 			aria-current={isActive ? "page" : undefined}
 			href={href}>
 			{children}

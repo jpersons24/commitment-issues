@@ -15,7 +15,7 @@ export const PageHeader = ({
 }: PageHeaderProps) => {
 	return (
 		<div className={`flex items-start justify-between gap-4 ${className}`}>
-			<h1>{title}</h1>
+			<h1 className={"text-2xl font-bold"}>{title}</h1>
 			{description && <p>{description}</p>}
 			{actions && <div>{actions}</div>}
 		</div>

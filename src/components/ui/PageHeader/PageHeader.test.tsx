@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { render, screen } from "@testing-library/react";
 
-import PageHeader from "./PageHeader";
+import { PageHeader } from "./PageHeader";
 
 describe("PageHeader", () => {
 	it("renders the title as a level-one heading", () => {
@@ -33,7 +33,9 @@ describe("PageHeader", () => {
 			/>,
 		);
 
-		expect(screen.getByRole("button", { name: "Subscribe" })).toBeInTheDocument();
+		expect(
+			screen.getByRole("button", { name: "Subscribe" }),
+		).toBeInTheDocument();
 	});
 
 	it("applies default layout classes", () => {
